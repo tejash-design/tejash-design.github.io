@@ -1,0 +1,50 @@
+/* ==========================================================================
+   RESPONSIVE OVERRIDES
+   The main responsive rules are included in style.css.
+   This file is kept separate so the existing project structure remains intact.
+   ========================================================================== */
+
+/* Large desktop */
+@media screen and (min-width: 1401px) {
+  #desktop-nav {
+    padding-left: 5rem;
+    padding-right: 5rem;
+  }
+
+  section {
+    padding-left: 5rem;
+    padding-right: 5rem;
+  }
+}
+
+/* Tablet / compact desktop */
+@media screen and (max-width: 1200px) {
+  #desktop-nav {
+    display: none;
+  }
+
+  #hamburger-nav {
+    display: flex;
+  }
+}
+
+/* Small tablet */
+@media screen and (max-width: 900px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 600px) {
+  .nav-links-container .nav-links {
+    flex-wrap: wrap;
+  }
+}
+
+/* Extra small mobile */
+@media screen and (max-width: 420px) {
+  .btn {
+    width: 100%;
+  }
+}
